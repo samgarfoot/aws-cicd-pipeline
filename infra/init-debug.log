@@ -1,0 +1,25 @@
+2026-12-04T19:59:43.136Z [INFO]  Terraform version: 1.12.0
+2026-12-04T19:59:43.137Z [DEBUG] using github.com/hashicorp/go-tfe v1.74.1
+2026-12-04T19:59:43.137Z [DEBUG] using github.com/hashicorp/hcl/v2 v2.23.1-0.20250203194505-ba0759438da2
+2026-12-04T19:59:43.137Z [DEBUG] using github.com/hashicorp/terraform-svchost v0.1.1
+2026-12-04T19:59:43.137Z [DEBUG] using github.com/zclconf/go-cty v1.16.2
+2026-12-04T19:59:43.137Z [INFO]  Go runtime version: go1.24.2
+2026-12-04T19:59:43.137Z [INFO]  CLI args: []string{"terraform", "init"}
+2026-12-04T19:59:43.137Z [DEBUG] Attempting to open CLI config file: /Users/samgarfoot/.terraformrc
+2026-12-04T19:59:43.137Z [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-12-04T19:59:43.138Z [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-12-04T19:59:43.138Z [DEBUG] ignoring non-existing provider search directory /Users/samgarfoot/.terraform.d/plugins
+2026-12-04T19:59:43.138Z [DEBUG] ignoring non-existing provider search directory /Users/samgarfoot/Library/Application Support/io.terraform/plugins
+2026-12-04T19:59:43.138Z [DEBUG] ignoring non-existing provider search directory /Library/Application Support/io.terraform/plugins
+2026-12-04T19:59:43.139Z [INFO]  CLI command args: []string{"init"}
+[0m[1mInitializing the backend...[0m
+2026-12-04T19:59:43.145Z [DEBUG] checking for provisioner in "."
+2026-12-04T19:59:43.145Z [DEBUG] checking for provisioner in "/usr/local/bin"
+[0m[1mInitializing provider plugins...[0m
+- Finding hashicorp/aws versions matching "~> 6.0"...
+2026-12-04T19:59:43.146Z [DEBUG] Service discovery for registry.terraform.io at https://registry.terraform.io/.well-known/terraform.json
+2026-12-04T19:59:43.383Z [DEBUG] GET https://registry.terraform.io/v1/providers/hashicorp/aws/versions
+2026-12-04T19:59:43.571Z [DEBUG] GET https://registry.terraform.io/v1/providers/hashicorp/aws/6.75.0/download/darwin/arm64
+2026-12-04T19:59:43.701Z [DEBUG] GET https://releases.hashicorp.com/terraform-provider-aws/6.75.0/terraform-provider-aws_6.75.0_SHA256SUMS
+2026-12-04T19:59:43.966Z [DEBUG] GET https://releases.hashicorp.com/terraform-provider-aws/6.75.0/terraform-provider-aws_6.75.0_SHA256SUMS.72D7468F.sig
+- Installing hashicorp/aws v6.75.0...
