@@ -26,6 +26,7 @@ Rather than upgrade the account, I fell back to a scoped IAM access key stored i
 - **State bucket created outside Terraform.** Terraform shouldn't manage the bucket that holds its own state; that's circular, and destroying it would orphan everything else.
 - **Public S3 bucket for the site.** Correct for a static website, but it is genuinely public. CloudFront with Origin Access Control in front of a private bucket is the hardened version.
 - **One pipeline user does both plan and apply.** That means a pull-request build has write credentials. Splitting it into a read-only plan identity and a separate apply identity would shrink the blast radius of a bad PR.
+- **Remote state in S3, not a local file.** Terraform's state lives in a shared, versioned S3 bucket with native locking, rather than on one laptop. This mirrors how a team runs Terraform in production: every engineer and the CI pipeline work against one authoritative copy of state, and the lock prevents two applies from colliding and corrupting it. Local state would trap the project on a single machine, make collaboration impossible, and put the state file (which can contain sensitive values) somewhere with no versioning or backup.
 
 ## What I'd do next
 
