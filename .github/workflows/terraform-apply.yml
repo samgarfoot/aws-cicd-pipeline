@@ -36,3 +36,9 @@ jobs:
 
       - name: Terraform apply
         run: terraform apply -auto-approve -no-color
+
+      - name: Upload site to S3
+        run: aws s3 sync ../site/ "s3://$(terraform output -raw site_bucket)/" --delete
+
+      - name: Show the URL
+        run: terraform output -raw website_url
