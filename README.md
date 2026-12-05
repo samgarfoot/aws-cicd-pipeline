@@ -14,7 +14,7 @@ project's resources only.
 
 ## Authentication
 
-The intended design was GitHub OIDC federation — GitHub signs a short-lived token per run, AWS validates it against a registered identity provider, and hands back temporary credentials, so no long-lived secrets are stored.
+The intended design was GitHub OIDC federation, GitHub signs a short-lived token per run, AWS validates it against a registered identity provider, and hands back temporary credentials, so no long-lived secrets are stored.
 
 I set this up fully: an IAM OIDC provider for `token.actions.githubusercontent.com`, and a role whose trust policy pins the `sub` claim to this repository. The configuration was correct and verified. However, this account is on AWS's new free-plan sign-up experience, which applies account-level guardrails that deny `sts:AssumeRoleWithWebIdentity` outright — so no trust policy could succeed.
 
